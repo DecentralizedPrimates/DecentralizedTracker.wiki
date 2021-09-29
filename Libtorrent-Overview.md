@@ -26,6 +26,12 @@ Libtorrent is an open-source implementation of the BitTorrent protocol. It is wr
 - MonoTorrent - Linux, Windows, OS X
 - rTorrent - Linux, OS X
 
+### Programming language:
+- Libtorrent - C++
+- MonoTorrent - C#
+- rTorrent - C++
+
+
 ### Cache:
 - Libtorrent - YES
 - MonoTorrent - YES
