@@ -14,3 +14,8 @@ Figma gives access to the project not only to designers, but also to all other t
 Convenient work with components - pre-prepared design elements (buttons, forms, etc.), the changes of which are applied to all its copies. If, for example, a client has a button style change and you make this change to the parent component, then it will automatically propagate to all buttons in all client layouts. This greatly speeds up the "drawing" process when you need to reuse the same design elements over and over - that is, when you are working on one large project or on a large number of small, repetitive projects for the same client.
 In Figma, unlike Photoshop, it is difficult to draw something that will then be impossible to layout. 
 Convenient built-in mode for developers, in which they cannot influence the design, but can get from the layout everything they need for further work: images, properties of objects and the distance between them, texts, etc.
+Links:
+* https://ux.pub/9-ui-ux-instrumentov-obyazatelnyh-dlya-lyubogo-dizaynera/
+* https://www.figma.com/ui-design-tool/
+* https://www.figma.com/pricing/
+* https://emailmatrix.ru/blog/figma/
