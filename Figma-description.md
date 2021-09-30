@@ -1,4 +1,4 @@
-The modern interface design tool
+# The modern interface design tool
 Figma took the best of Sketch and added a lot of things that Sketch missed. The best thing about Figma is that it is browser based (therefore platform independent) and all syncs. Also Figma have CSS, and you don't need to use a third tool like Zeplin or Inspect from Invision Studio. Figma is constantly being improved, for example, a scroll animation was recently added to the prototype.
 The features of the free version:
 * Unlimited files in drafts
