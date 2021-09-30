@@ -46,3 +46,9 @@ Libtorrent is an open-source implementation of the BitTorrent protocol. It is wr
 - Libtorrent - YES
 - MonoTorrent - YES
 - rTorrent - YES
+
+### Links:
+- [Libtorrent](https://github.com/arvidn/libtorrent)
+- [MonoTorrent](https://github.com/alanmcgovern/monotorrent)
+- [rTorrent](https://github.com/rakshasa/rtorrent)
+
