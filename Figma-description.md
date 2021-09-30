@@ -7,6 +7,7 @@ The features of the free version:
 * 1 team project
 * 30-day version history
 * Unlimited cloud storage
+
 At the same time, the free version has a minimum number of restrictions. For example, it lacks the ability to organize and distribute all layouts in the appropriate client folders or maintain centralized design systems that are available to several users at once. Sometimes this is not enough, but this is just a matter of convenience.
 All work in Figma is done in the cloud. So, there is no need to fiddle with the transfer of sources between designers and developers - all layouts are available from anywhere in the world and from any device.
 Figma gives access to the project not only to designers, but also to all other team members. This allows developers, copywriters and even clients to view the layout online and immediately comment with edits or comments.
