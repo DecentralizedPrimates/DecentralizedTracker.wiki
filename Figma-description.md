@@ -1,3 +1,5 @@
+# What is the Figma
+Figma is a web-based graphics editing and user interface design app. You can use it to do all kinds of graphic design work from wireframing websites, designing mobile app interfaces, prototyping designs, crafting social media posts, and everything in between. Figma is different from other graphics editing tools.
 # The modern interface design tool
 Figma took the best of Sketch and added a lot of things that Sketch missed. The best thing about Figma is that it is browser based (therefore platform independent) and all syncs. Also Figma have CSS, and you don't need to use a third tool like Zeplin or Inspect from Invision Studio. Figma is constantly being improved, for example, a scroll animation was recently added to the prototype.
 The features of the free version:
@@ -19,3 +21,4 @@ Convenient built-in mode for developers, in which they cannot influence the desi
 * https://www.figma.com/ui-design-tool/
 * https://www.figma.com/pricing/
 * https://emailmatrix.ru/blog/figma/
+* https://www.theme-junkie.com/what-is-figma/
