@@ -22,7 +22,7 @@ At the same time, the free version has a minimum number of restrictions. For exa
 Convenient work with components - pre-prepared design elements (buttons, forms, etc.), the changes of which are applied to all its copies. If, for example, a client has a button style change and you make this change to the parent component, then it will automatically propagate to all buttons in all client layouts. 
 # Links
 * https://ux.pub/9-ui-ux-instrumentov-obyazatelnyh-dlya-lyubogo-dizaynera/
-* https://ru.reactjs.org/docs/getting-started.html
+* https://tilda.education/articles-figma
 * https://www.figma.com/pricing/
 * https://emailmatrix.ru/blog/figma/
 * https://www.theme-junkie.com/what-is-figma/
