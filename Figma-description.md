@@ -1,5 +1,5 @@
 # What is the Figma
-Figma is a web-based graphics editing and user interface design app. You can use it to do all kinds of graphic design work from wireframing websites, designing mobile app interfaces, **prototyping designs**, crafting social media posts, and everything in between. Figma is different from other graphics editing tools.
+Figma is a web-based graphics editing and user interface design app. You can use it to do all kinds of graphic design work from wireframing websites, designing mobile app interfaces, prototyping designs, crafting social media posts, and everything in between. Figma is different from other graphics editing tools.
 ## What is the prototype
 A prototype is a model of a site or application. It makes it easier for the customer to evaluate how people will use the product. To create a website prototype, a designer draws screens and creates links between them.
 ## What are the interfaces
