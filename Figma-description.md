@@ -8,7 +8,7 @@ Interface elements are the look and feel of the product. In Figma, you can creat
 Pop-up window on the site (pop-up window) - the format of online advertising. This is a block with a short message that pops up during a visit to the site.
 # Vector graphics
 Figma has basic tools for working with vector objects, it allows you to export your design in SVG format, import vector objects from a professional vector-based design and drawing programs.
-# The main features of the free version:
+# The main features of the free version
 * Unlimited files in drafts
 * Unlimited viewers and commenters
 * Unlimited editors on 3 team files
