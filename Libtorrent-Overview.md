@@ -52,7 +52,7 @@ Libtorrent is an open-source implementation of the BitTorrent protocol. It is wr
 - MonoTorrent - 3, 5, 6, 9, 10, 11, 12, 14, 15, 16, 19, 20, 23, 27, 48
 - rTorrent - -
 
-[all BEPs](http://www.bittorrent.org/beps/bep_0000.html)
+[Full list of BEPs](http://www.bittorrent.org/beps/bep_0000.html)
 
 ### Links:
 - [Libtorrent](https://github.com/arvidn/libtorrent)
