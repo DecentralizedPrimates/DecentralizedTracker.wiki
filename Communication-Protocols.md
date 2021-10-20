@@ -35,5 +35,5 @@ In order to provide services described by the Protocols, several storages should
 ## Votes Storage
 In this storage the hashes of the Votes processed by the node are stored. In order to save space, only recent records are stored. More formally, as soon as $m$ minutes since the Vote generation pasts, it should be removed from the Storage.
 
-##Tags Storage
+## Tags Storage
 In this storage the node collects statistics built on the basis of the users' Votes. More formally, the storage consists of rows (M, A, V, Votes), where Votes is the total number of votes given for the statement "Attribute A of the file M equals V).
