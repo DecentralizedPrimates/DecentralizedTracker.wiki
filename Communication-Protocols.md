@@ -30,7 +30,7 @@ Let suppose the node was requested to find such files that attributes A1,...An e
 For each tuple (MagnetLink, A, V) information about which was received from at least P=4 peers, the node can update its Tags Storage by the next rule: the new value of Votes equals median of all received values. All received hashes are added to the Hashes Storage by the usual rule.
 
 # Storages
-In order to provide services described by the Protocols, several storages should be used:
+In order to provide services described by the Protocols, several storages should be used.
 
 ## Votes Storage
 In this storage the hashes of the Votes processed by the node are stored. In order to save space, only recent records are stored. More formally, as soon as $m$ minutes since the Vote generation pasts, it should be removed from the Storage.
