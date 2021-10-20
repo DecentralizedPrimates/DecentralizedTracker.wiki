@@ -14,8 +14,8 @@ The spreading the tags is performed via [Gossip Protocol](https://en.wikipedia.o
 `(MagnetLink, Time, Tags, Sault)`, where MagnetLink is in fact the corresponding content URI, Time is the time of the Vote generation, Tags is a dictionary of tags (keys - attributes, e.g. title), salt - random number. 
 
 As soon as a node receives such a Vote it checks whether it is valid and in case of validity it
-1. stores its hash in local storage
-2. takes into account the tags given in the vote (adds 1 to the corresponding counter)
+1. stores its hash in the Votes Storage
+2. updates corresponding rows in Tags Storage
 3. sends the Vote to its peers
 The node considers that a Vote is valid if:
 1. the Vote is not too old (it was generated not more then m=10 minutes ago)
@@ -24,10 +24,15 @@ The node considers that a Vote is valid if:
 
 # Lazy Synchronization Protocol
 
-The protocol allows to synchronize tags in a lazy format: only on demand.
-As soon as a search query is given to the node, it asks all its peers for information
+The protocol allows to synchronize tags in a lazy format: only on demand. 
+Let suppose the node was requested to find such files that attributes A1,...An equal V1,...Vn. The node queries its peers for each of the attributes with the given value to provide topN (according to the number of Votes) files. As the response, for each pair (A,V) the peer returns tuple (MagnetLink, Votes, Hashes) where Hashes is the list of hashes from the Hashes storage that influence the value of Votes.
+For each tuple (MagnetLink, A, V) information about which was received from at least P=4 peers, the node can update its Tags Storage by the next rule: the new value of Votes equals median of all received values. All received hashes are added to the Hashes Storage by the usual rule.
 
- most relevant content for the given tag and tries to take into account the fact hat the network connection is not ideal so the Tags Distribution Protocol does not guarantee that all the nodes have the same set of tags.
-In order to process a query the node locally finds the most relevant content for the tag and queries his peers for their opinion. After receiving the opinions the node averages them and chooses the necessary number of the most relevant.
+#Storages
+In order to provide services described by the Protocols, several storages should be used:
 
-Note. The protocol does not determine the definition of relevance. For the first version we consider that the more Votes are collected, the more relevant the content is.
+##Votes Storage
+In this storage the hashes of the Votes processed by the node are stored. In order to save space, only recent records are stored. More formally, as soon as $m$ minutes since the Vote generation pasts, it should be removed from the Storage.
+
+##Tags Storage
+In this storage the node collects statistics built on the basis of the users' Votes. More formally, the storage consists of rows (M, A, V, Votes), where Votes is the total number of votes given for the statement "Attribute A of the file M equals V).
