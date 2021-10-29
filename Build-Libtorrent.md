@@ -15,8 +15,8 @@ Here boost_A_B_C is the downloaded version of Boost (e.g. `boost_1_77_0`).
 
 5. Add the following paths to `PATH`:
 ```
-C:\Program Files\Boost\boost_1_77_0
-C:\Program Files\Boost\boost_1_77_0\stage\lib
+C:\Program Files\Boost\boost_A_B_C
+C:\Program Files\Boost\boost_A_B_C\stage\lib
 ```
 6. Create the following ```BOOST_BUILD_PATH``` environment variable with the value `C:\Program Files\Boost\boost_1_77_0`
 7. Download [openSSL](https://slproweb.com/products/Win32OpenSSL.html) (NOT Light version) and install it
