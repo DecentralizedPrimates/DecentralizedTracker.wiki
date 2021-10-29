@@ -24,7 +24,7 @@ C:\Program Files\Boost\boost_A_B_C\stage\lib
 9. Run command line **as administrator**
 10. In the command line run
 ```
-cd _PATH_TO_LIBTORRENT_\bindings\python
+cd PATH_TO_LIBTORRENT\bindings\python
 python setup.py build
 python setup.py install
 ```
