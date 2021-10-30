@@ -23,7 +23,7 @@ C:\Program Files\Boost\boost_A_B_C\stage\lib
 ## openSSL
 7. Download [openSSL](https://slproweb.com/products/Win32OpenSSL.html) (NOT Light version) and install it
 
-##Libtorrent
+## Libtorrent
 8. Clone [libtorrent](https://github.com/arvidn/libtorrent/tree/master) with its submodules (use ```git clone --recurse-submodules link_to_git```)
 9. Run command line **as administrator**
 10. In the command line run
