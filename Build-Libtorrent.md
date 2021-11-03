@@ -33,3 +33,33 @@ python setup.py build
 python setup.py install
 ```
 Here _PATH_TO_LIBTORRENT_ is the folder in which you have cloned libtorrent
+
+# Linux
+Tested on Ubuntu 20.04
+## Boost
+1. Open Terminal (Ctrl+Alt+T)
+2. Run the following commands
+```
+sudo apt install libboost-all-dev libboost-tools-dev libboost-dev libboost-system-dev
+echo "using gcc ;" >>~/user-config.jam
+b2 crypto=openssl cxxstd=14 release
+```
+
+## OpenSSL
+3. In command line run
+```
+sudo apt install libssl-dev
+```
+
+## Libtorrent
+8. Clone [libtorrent](https://github.com/arvidn/libtorrent/tree/master) with its submodules
+```
+git clone --recurse-submodules https://github.com/arvidn/libtorrent.git
+```
+9. Open the cloned ```libtorrent``` folder in Terminal
+10. Run
+```
+cd ./bindings/python
+sudo python setup.py build
+sudo python setup.py install
+```
