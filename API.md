@@ -4,4 +4,5 @@ For interacting with the network local client API should contain the following e
 3. Settings (POST)
 4. Upload (POST)
 5. AddCategorie (POST)
-6. Download (GET)
+6. Download (POST)
+7. TrackingDownload (GET)
