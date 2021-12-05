@@ -67,3 +67,9 @@ Type: POST
 Use: used to downloading files.
 Parameters:
   > Id - the Id of downloaded file.
+
+* StopDownloading
+Type: GET
+Use: used to stop downloading or uploading some file.
+Parameters:
+  > Id - the Id of file which must be stoped
