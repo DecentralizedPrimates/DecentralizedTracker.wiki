@@ -9,8 +9,8 @@ Return: UI and torrent list of most popular torrent.
 Use: used to searching torrents by name, studio, years, etc.
 Type: GET 
 Parameters:
-  > QueryName- this param is text string which typing of user (required).
-  > Year- this param is time period of creation film (optional)
+  > QueryName- this param is text string which typing of user (required).\\
+  > Year- this param is time period of creation film (optional).\\
   > Rating- this param is time period of creation film (optional)
   > Country
   > Studio
