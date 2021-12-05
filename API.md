@@ -72,4 +72,4 @@ Parameters:
 Type: GET
 Use: used to stop downloading or uploading some file.
 Parameters:
-  > Id - the Id of file which must be stoped
+  > Id - the Id of file which downloads or uploads must be stopped
