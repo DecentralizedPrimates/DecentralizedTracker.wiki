@@ -60,7 +60,7 @@ Parameters:
 Type: POST
 Use: used to add a category to an already uploaded file.
 Parameters:
-  > Categorie - the list of strings which are the categories
+  > Categories - the list of strings which are the categories
 
 * Download 
 Type: POST
