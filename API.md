@@ -41,9 +41,29 @@ Return: the UI for uploading files.
 Type: GET
 Use: used to get all previously downloaded files.
 No parameters.
-Return: the UI and downloaded files.
+Return: the UI and the list of previously downloaded files.
 
-5. AddCategorie (POST)
-6. Download (POST)
-7. TrackingDownload (GET)
-8. StopDownload (GET)
+* GetUploadeds
+Type: GET
+Use: used to get all previously uploaded files.
+No parameters.
+Return: the UI and the list of previously uploaded files.
+
+* PostUpload
+Type: POST
+Use: used to upload file and its properties such as name, description, images, etc.
+Parameters:
+  > File - uploaded file
+  > Params - the list of all properties name, description, etc.
+
+* AddCategorie 
+Type: POST
+Use: used to add a category to an already uploaded file.
+Parameters:
+  > Categorie - the list of strings which are the categories
+
+* Download 
+Type: POST
+Use: used to downloading files.
+Parameters:
+  > Id - the Id of downloaded file.
