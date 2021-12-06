@@ -25,6 +25,12 @@ Parameters:
   > Id- this param is Id of torrent which selected of user (required).  
 Return: torrent list of info, files, actors and UI.  
 
+* GetSettingsUI  
+Use: used to get UI settings
+Type: GET   
+No Parameters.  
+Return: UI.   
+
 * PostSettings  
 Use: used to get the files info and actors by id torrents and to get UI FilmScreenInfo.  
 Type: POST  
