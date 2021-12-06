@@ -26,7 +26,7 @@ Parameters:
 Return: torrent list of info, files, actors and UI.  
 
 * GetSettingsUI  
-Use: used to get UI settings
+Use: used to get UI settings  
 Type: GET   
 No Parameters.  
 Return: UI.   
