@@ -11,7 +11,7 @@ Type: GET
 Parameters:  
   > QueryName- this param is text string which typing of user (required).  
   > Year- this param is time period of creation film (optional).  
-  > Rating- this param is time period of creation film (optional)  
+  > Rating- this param is the rating of film (optional)  
   > Country  
   > Studio  
   > Quality  
