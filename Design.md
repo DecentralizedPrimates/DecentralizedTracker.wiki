@@ -21,3 +21,16 @@ Link - https://www.figma.com/file/kzo8EM7R1xRWryhVxDeOES/DecentralizedPrimates?n
 
 <img width="736" alt="Снимок экрана 2021-12-09 в 11 51 43" src="https://user-images.githubusercontent.com/62793695/145373791-c15c0352-5baf-4f46-8d8b-d7ce59b54e20.png">
 
+## Upload Screen
+
+<img width="384" alt="Снимок экрана 2021-12-09 в 11 53 38" src="https://user-images.githubusercontent.com/62793695/145374113-82df9fd5-cd77-40c4-831a-6dbe566ec103.png">
+
+## Downloads
+
+<img width="900" alt="Снимок экрана 2021-12-09 в 11 55 30" src="https://user-images.githubusercontent.com/62793695/145374479-2bb069db-130f-4925-ac2e-716e000acd5e.png">
+
+## Uploads
+
+<img width="903" alt="Снимок экрана 2021-12-09 в 11 55 42" src="https://user-images.githubusercontent.com/62793695/145374491-94f9681c-85c0-4ee7-8ef8-0ff466713350.png">
+
+
