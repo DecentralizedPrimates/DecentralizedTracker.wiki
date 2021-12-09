@@ -8,4 +8,16 @@ Link - https://www.figma.com/file/kzo8EM7R1xRWryhVxDeOES/DecentralizedPrimates?n
 
 
 ## Main Screen 
-![Main Screen](https://imgur.com/f2JT8Pf)
+
+<img width="829" alt="Снимок экрана 2021-12-09 в 11 39 10" src="https://user-images.githubusercontent.com/62793695/145372917-cda896a4-7257-4465-a2b8-662b88cfb668.png">
+
+## Film Screen Information 
+
+<img width="734" alt="Снимок экрана 2021-12-09 в 11 49 28" src="https://user-images.githubusercontent.com/62793695/145373465-ffdac9d0-f42a-4e69-bd66-7834970cda8a.png">
+<img width="735" alt="Снимок экрана 2021-12-09 в 11 49 39" src="https://user-images.githubusercontent.com/62793695/145373481-2ca1becc-b99b-48b7-9d18-7dd97fee295a.png">
+<img width="737" alt="Снимок экрана 2021-12-09 в 11 49 50" src="https://user-images.githubusercontent.com/62793695/145373484-4e10220a-7335-4844-9590-38325faa7afc.png">
+
+## Settings 
+
+<img width="736" alt="Снимок экрана 2021-12-09 в 11 51 43" src="https://user-images.githubusercontent.com/62793695/145373791-c15c0352-5baf-4f46-8d8b-d7ce59b54e20.png">
+
